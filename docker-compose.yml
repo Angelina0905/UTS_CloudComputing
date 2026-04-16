@@ -1,0 +1,15 @@
+services:
+  # Container untuk Backend
+  backend-app:
+    build: ./backend
+    ports:
+      - "3000:3000"
+    env_file: ./backend/.env
+    restart: always
+
+  # Container untuk Frontend
+  frontend-app:
+    build: ./frontend
+    ports:
+      - "80:80"
+    restart: always
